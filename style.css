@@ -1,0 +1,27 @@
+p{
+    font-size: 30vh;
+}
+
+body{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items:center;
+
+}
+
+#div2{
+    height:auto;
+    width:auto;
+    display:flex;
+    justify-content:space-between;
+    gap:30px;
+    flex-wrap: nowrap;
+}
+
+button{
+    border-radius: 30%;
+    width:10vh;
+    height:auto;
+    font-size: 120%;
+}
